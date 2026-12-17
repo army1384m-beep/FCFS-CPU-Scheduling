@@ -54,6 +54,7 @@ First Come First Served (FCFS)
 
 Operating Systems Principles
 
-## Author
+## Authors
 
-Operating Systems Course Project
+- Maryam Rahmati
+- Sarina Sattari
